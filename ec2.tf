@@ -4,7 +4,7 @@ provider "aws" {
 }
 
 
-resource "aws_ec2" "lulliraj"{
+resource "aws_instance" "lulliraj"{
     key_name ="sample"
     ami = "ami-0b6d9d3d33ba97d99"
     instance_type ="t3.micro"
